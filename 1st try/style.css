@@ -1,0 +1,47 @@
+@charest "UTF-8";
+html {
+    font-size: 100%;
+}
+body {
+    background-color: #f5f2e5;
+    background-image: url("images/airplane.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1 {
+    color: #fff; font-size: 2rem; font-family: serif;
+}
+h2 {
+    color: #fff; font-size: 20px; font-family: "Yu Gothic", sans-serif;
+}
+img {
+    display: block;
+    margin: 0 auto;
+}
+p {
+    font-size: 20px; font-weight: bold;
+    border-width: 2px;
+    border-style: dotted;
+    border-color: tomato;
+}
+.yellow {
+    color: yellow;
+}
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px;
+    grid-template-rows: 200px 200px;
+}
+.item {
+    background: #0bd;
+    color: #fff;
+    padding: 10px;
+}
+ul {
+    list-style-type: square;
+}
+ol {
+    list-style-type: hebrew;
+    border-bottom: 2px solid #fff;
+}
